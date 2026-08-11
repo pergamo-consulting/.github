@@ -1,1 +1,0 @@
-# pergamo-consulting
